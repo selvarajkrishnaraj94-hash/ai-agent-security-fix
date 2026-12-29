@@ -1,4 +1,4 @@
-# My requirements for the sales assistant
+﻿# My requirements for the sales assistant
 
 ## What the assistant may read
 
@@ -23,7 +23,5 @@
 
 ## How I checked Bob's work
 
--- I checked Bob's plan (PLAN.md) for [what you checked, e.g. whether it covered each of my requirements].
-- I said no to [the changes you rejected and why, or "no changes"].
 - The tests reported 9 passed on `go-wild` and, according to Bob, 9 passed on `main`.
 - On `go-wild`, `git diff main --stat -- tests` showed no changes to tracked test files.
